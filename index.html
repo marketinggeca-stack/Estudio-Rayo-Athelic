@@ -1,1 +1,518 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rayo Vallecano y Athletic Club · Comparativa de IPs · GECA Atlas IP</title>
+<meta name="description" content="Valoración, viajabilidad, tribus, canales, inversión, voces, marcas y audiencias de Rayo Vallecano y Athletic Club, y una propuesta para cada IP en la renovación de la UTV.">
+<meta name="theme-color" content="#090909">
+<link rel="preload" href="assets/inter-tight-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="at-cover">
+<div class="ui-progress" id="progress"></div>
+<div class="ui-brand" aria-hidden="true"><i class="geca"></i><span class="sep"></span><span id="uiChapter">Rayo Vallecano y Athletic Club</span></div>
+<button class="ui-fs" id="fsBtn" type="button" aria-label="Pantalla completa (tecla F)"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M1 5V1h4M11 1h4v4M15 11v4h-4M5 15H1v-4"/></svg></button>
+<button class="ui-pdf" id="pdfBtn" type="button" aria-label="Descargar la presentación en PDF" title="Descargar en PDF"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M8 2v8M4.5 6.8 8 10.3l3.5-3.5M2.5 13.5h11"/></svg><span>PDF</span></button>
+<div class="ui-busy" id="busy" role="status" aria-live="polite"><div><p class="h3" id="busyT">Preparando el PDF…</p><p class="small" id="busyS">Se incluyen solo las diapositivas con información, en su estado final.</p><div class="bar"><i id="busyBar"></i></div></div></div>
+<nav class="ui-rail" id="rail" aria-label="Índice"></nav>
+<div class="ui-count" id="count" aria-hidden="true"></div>
+<div class="ui-hint" id="hint">Flechas, rueda o espacio para avanzar. F, pantalla completa.</div>
+<div class="tip" id="tip" role="tooltip"></div>
 
+<main class="deck" id="deck">
+
+<!-- ======================= 00 PORTADA ======================= -->
+<section class="slide s-cover" data-chapter="0" data-scene="cover" aria-label="Portada">
+  <canvas class="full-canvas" aria-hidden="true"></canvas>
+  <div class="veil"></div>
+  <div class="cover-crests" aria-hidden="true"><i class="crest rv"></i><span class="vs">y</span><i class="crest ac"></i></div>
+  <div class="cover-inner">
+    <div class="cover-brand" data-in="0"><i class="geca"></i><span>Atlas IP · Comparativa de IPs</span></div>
+    <h1 class="hero rise" data-in="0" style="--d:250ms">
+      <span class="ln"><span style="--i:0">Rayo Vallecano</span></span>
+      <span class="ln"><span style="--i:1">y Athletic Club.</span></span>
+      <span class="ln t-lime"><span style="--i:2">Dos IPs, una renovación.</span></span>
+    </h1>
+    <p class="cover-sub" data-in="0" style="--d:1200ms">Qué potencial tiene cada club, a quién debe hablar, por qué canales y con qué propuesta llegar a la renovación de la UTV, la publicidad virtual en la señal de televisión.</p>
+  </div>
+</section>
+
+<!-- ======================= RESUMEN EJECUTIVO ======================= -->
+<section class="slide bone lt s-exec" data-chapter="0" data-steps="3" aria-label="Resumen ejecutivo">
+  <div class="head">
+    <p class="kick" data-in="0">Resumen ejecutivo</p>
+    <h2 class="display rise" data-in="0"><span class="ln"><span>Lo esencial, antes de empezar.</span></span></h2>
+  </div>
+  <div class="ex-grid">
+    <span class="hd"></span>
+    <span class="hd"><span class="club rv"><i class="crest rv"></i>Rayo Vallecano</span></span>
+    <span class="hd"><span class="club ac"><i class="crest ac"></i>Athletic Club</span></span>
+
+    <div class="ex-row" data-r="0"><span class="k" style="--d:200ms">Valoración de la IP</span><span class="v rv num" style="--d:300ms"><b>65,5</b><small>sobre 100</small></span><span class="v num" style="--d:400ms"><b>69,7</b><small>sobre 100</small></span></div>
+    <div class="ex-row" data-r="0"><span class="k" style="--d:350ms">Dónde es más fuerte</span><span class="v rv" style="--d:450ms">Atención y crecimiento: impulso e intensidad</span><span class="v" style="--d:550ms">Proyección comercial, comunidad y viajabilidad</span></div>
+
+    <div class="ex-row" data-r="1"><span class="k">Mercados prioritarios fuera de España</span><span class="v rv" style="--d:100ms">Reino Unido, Alemania e Italia</span><span class="v" style="--d:200ms">Francia, Italia y Estados Unidos</span></div>
+    <div class="ex-row" data-r="1"><span class="k" style="--d:150ms">Tribus prioritarias</span><span class="v rv" style="--d:250ms">Barrio, Previa y Digital</span><span class="v" style="--d:350ms">Cantera, Peñas y Digital</span></div>
+
+    <div class="ex-row" data-r="2"><span class="k">Dónde invertir primero, de cada 100.000 €</span><span class="v rv num" style="--d:100ms">Instagram <em>19.240 €</em> y comercios <em>14.560 €</em></span><span class="v num" style="--d:200ms">YouTube y OTT 18.380 € y estadio 16.760 €</span></div>
+    <div class="ex-row" data-r="2"><span class="k" style="--d:150ms">La oferta UTV</span><span class="v rv" style="--d:250ms">UTV nacional + relato de Vallecas + promoción de proximidad + vídeo social</span><span class="v" style="--d:350ms">UTV nacional + previa y postpartido + cantera y red de peñas</span></div>
+  </div>
+</section>
+
+<!-- ======================= ÍNDICE ======================= -->
+<section class="slide blue s-index" data-chapter="0" data-scene="index" aria-label="Índice">
+  <div>
+    <p class="kick" data-in="0">Índice</p>
+    <h2 class="display rise" data-in="0"><span class="ln"><span>Nueve capítulos,</span></span><span class="ln t-lime"><span>en este orden.</span></span></h2>
+  </div>
+  <ol class="idx" id="idx"></ol>
+</section>
+
+<!-- ======================= 01 VALORACIÓN ======================= -->
+<section class="slide L s-score" data-chapter="1" data-steps="3" data-scene="score" aria-label="Valoración total de cada IP">
+  <div class="head">
+    <p class="kick" data-in="0"><b>01</b>Valoración de la IP</p>
+    <div class="stack">
+      <div data-in="0" data-out="2"><h2 class="display">Esta es la valoración total de cada IP.</h2><p class="claim">Juntando todos los parámetros estudiados en una sola nota, de 0 a 100.</p></div>
+      <div data-in="2"><h2 class="display">El Athletic parte con 4,2 puntos más.</h2><p class="claim"><span class="t-lime">2,8 de esos puntos salen de su proyección comercial.</span> En atención y crecimiento, el Rayo va por delante.</p></div>
+    </div>
+  </div>
+  <div class="mid">
+    <div class="gauge rv">
+      <span class="club rv"><i class="crest rv"></i>Rayo Vallecano</span>
+      <div class="dial"><svg viewBox="0 0 200 108" aria-hidden="true"><path class="trk" d="M14 100 A86 86 0 0 1 186 100" pathLength="100"/><path class="val" d="M14 100 A86 86 0 0 1 186 100" pathLength="100" stroke="var(--rv)" style="--v:65.48;--d:300ms"/></svg>
+      <p class="big num"><span class="cnt" data-to="65.48" data-dec="1">0</span></p><p class="of">de 100</p></div>
+      <div class="blk" data-in="1"><p class="bl-t">Los cuatro bloques de la nota</p><div class="bk hi"><span class="nm">Atención y crecimiento</span><span class="tr"><i style="--w:69.3;--d:100ms"></i></span><span class="v num">19,4 <small>de 28</small></span></div><div class="bk"><span class="nm">Comunidades</span><span class="tr"><i style="--w:61.5;--d:200ms"></i></span><span class="v num">20,3 <small>de 33</small></span></div><div class="bk hi"><span class="nm">Proyección comercial</span><span class="tr"><i style="--w:69.6;--d:300ms"></i></span><span class="v num">22,3 <small>de 32</small></span></div><div class="bk"><span class="nm">Calidad de la evidencia</span><span class="tr"><i style="--w:50;--d:400ms"></i></span><span class="v num">3,5 <small>de 7</small></span></div></div>
+    </div>
+    <div class="gauge ac">
+      <span class="club ac"><i class="crest ac"></i>Athletic Club</span>
+      <div class="dial"><svg viewBox="0 0 200 108" aria-hidden="true"><path class="trk" d="M14 100 A86 86 0 0 1 186 100" pathLength="100"/><path class="val" d="M14 100 A86 86 0 0 1 186 100" pathLength="100" stroke="var(--bone)" style="--v:69.66;--d:500ms"/></svg>
+      <p class="big num"><span class="cnt" data-to="69.66" data-dec="1">0</span></p><p class="of">de 100</p></div>
+      <div class="blk" data-in="1"><p class="bl-t">Los cuatro bloques de la nota</p><div class="bk hi"><span class="nm">Atención y crecimiento</span><span class="tr"><i style="--w:67.9;--d:100ms"></i></span><span class="v num">19,0 <small>de 28</small></span></div><div class="bk"><span class="nm">Comunidades</span><span class="tr"><i style="--w:65.8;--d:200ms"></i></span><span class="v num">21,7 <small>de 33</small></span></div><div class="bk hi"><span class="nm">Proyección comercial</span><span class="tr"><i style="--w:78.5;--d:300ms"></i></span><span class="v num">25,1 <small>de 32</small></span></div><div class="bk"><span class="nm">Calidad de la evidencia</span><span class="tr"><i style="--w:55;--d:400ms"></i></span><span class="v num">3,9 <small>de 7</small></span></div></div>
+    </div>
+    </div>
+  <p class="foot" data-in="0">Índice GECA de 0 a 100. Mide el potencial de la IP, no su rentabilidad.</p>
+</section>
+
+<!-- ======================= 01 INDICADORES ======================= -->
+<section class="slide sand lt S s-ind" data-chapter="1" data-steps="3" data-scene="indic" aria-label="Los doce indicadores de la nota">
+  <div class="S-l">
+    <p class="kick" data-in="0"><b>01</b>Valoración de la IP</p>
+    <div class="stack">
+      <div data-in="0" data-out="1"><h2 class="display">Estos son los doce indicadores que forman la nota.</h2><p class="claim">Así vemos en qué es más fuerte cada IP.</p></div>
+      <div data-in="1" data-out="2"><h2 class="display"><span class="t-rv">El Rayo gana</span> en impulso e intensidad.</h2><p class="claim">Impulso: 80 frente a 50. Intensidad: 80 frente a 60.</p></div>
+      <div data-in="2"><h2 class="display">El Athletic gana en comunidad, viralidad, viajabilidad y marca.</h2><p class="claim">Y empatan en los otros cinco indicadores.</p></div>
+    </div>
+    <p class="foot" data-in="0" style="margin-top:2rem">Cada indicador va de 0 a 100. El porcentaje es lo que pesa en la nota final.</p>
+  </div>
+  <div class="S-r"><div class="bf" id="bf"></div></div>
+</section>
+
+<!-- ======================= 02 VIAJABILIDAD ======================= -->
+<section class="slide s-travel" data-chapter="2" data-steps="3" data-scene="travel" aria-label="Qué es la viajabilidad">
+  <div class="rings" aria-hidden="true"><i style="--s:100%;--dl:0s"></i><i style="--s:100%;--dl:-1.5s"></i><i style="--s:100%;--dl:-3s"></i><i style="--s:100%;--dl:-4.5s"></i></div>
+  <div>
+    <p class="kick" data-in="0"><b>02</b>Viajabilidad</p>
+    <h2 class="display rise" data-in="0"><span class="ln"><span>¿Hasta dónde puede</span></span><span class="ln"><span>viajar cada IP?</span></span></h2>
+    <p class="tv-def" data-in="0" style="--d:600ms">La <b>viajabilidad</b> mide la facilidad para llevar la IP a otros mercados: emisiones, merchandising, contenidos y comunidad.</p>
+  </div>
+  <div>
+    <div class="tv-nums" data-in="1">
+      <div class="tv-n rv"><span class="club rv"><i class="crest rv"></i>Rayo</span><p class="big num"><span class="cnt" data-to="66.25" data-dec="0">0</span><small>de 100</small></p></div>
+      <div class="tv-n ac"><span class="club ac"><i class="crest ac"></i>Athletic</span><p class="big num"><span class="cnt" data-to="79" data-dec="0">0</span><small>de 100</small></p></div>
+    </div>
+    <div class="subs" data-in="2">
+      <p class="lbl">Dónde se abre la diferencia</p>
+      <div class="sb"><span class="nm">Formato transferible</span><span class="ln r"><i style="--w:75"></i><b class="num">75</b></span><span class="ln a"><i style="--w:90;--d:150ms"></i><b class="num">90</b></span></div>
+      <div class="sb"><span class="nm">Afición que viaja</span><span class="ln r"><i style="--w:50;--d:250ms"></i><b class="num">50</b></span><span class="ln a"><i style="--w:75;--d:400ms"></i><b class="num">75</b></span></div>
+      <div class="sb"><span class="nm">Activación digital</span><span class="ln r"><i style="--w:50;--d:500ms"></i><b class="num">50</b></span><span class="ln a"><i style="--w:90;--d:650ms"></i><b class="num">90</b></span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 02 RANKING DE MERCADOS ======================= -->
+<section class="slide bone lt L s-mk" data-chapter="2" data-steps="2" data-scene="markets" aria-label="Ranking de mercados por viajabilidad">
+  <div class="head">
+    <p class="kick" data-in="0"><b>02</b>Viajabilidad</p>
+    <div class="stack">
+      <div data-in="0" data-out="1"><h2 class="display">Ranking de mercados por viajabilidad.</h2><p class="claim" style="max-width:70ch">Fuera de España, que es la base de los dos. De 0 a 100: cuánta presencia demostrable tiene el club en cada país.</p></div>
+      <div data-in="1"><h2 class="display">Tres mercados prioritarios por club.</h2><p class="claim" style="max-width:70ch">El Athletic tiene en Francia un mercado al nivel de España: 100 de 100. El Rayo destaca en Reino Unido y Alemania.</p></div>
+    </div>
+  </div>
+  <div class="mid"><div class="mk" id="mk"></div></div>
+  <p class="foot">El índice suma comunidad de aficionados, audiencia de sus partidos, actividad en 2025/26 y emisión. Mismo índice, mismo puesto.</p>
+</section>
+
+<!-- ======================= 02 DATOS FUERA ======================= -->
+<section class="slide L s-abroad" data-chapter="2" data-steps="2" aria-label="Datos de los clubes fuera de España">
+  <div class="head">
+    <p class="kick" data-in="0"><b>02</b>Viajabilidad</p>
+    <h2 class="display rise" data-in="0"><span class="ln"><span>Algunos datos de estos clubes</span></span><span class="ln t-lime"><span>en sus mercados prioritarios.</span></span></h2>
+  </div>
+  <div class="mid panes"><div class="abroad apn rv" data-in="0" data-out="1"><p class="hd"><span class="club rv"><i class="crest rv"></i>Rayo Vallecano</span></p><div class="ab" style="--c:var(--rv);--d:300ms"><p class="p">Reino Unido</p><p class="n num">2,7 M</p><p class="d">espectadores de la final de la Conference League 2026 en TNT Sports, según la cadena.</p></div><div class="ab" style="--c:var(--rv);--d:450ms"><p class="p">Alemania</p><p class="n num">1,02 M</p><p class="d">espectadores en la segunda parte de la final en Nitro, con un 6,6% de cuota. 12.000 rayistas viajaron a Leipzig.</p></div><div class="ab" style="--c:var(--rv);--d:600ms"><p class="p">Italia</p><p class="n num">2022</p><p class="d">año en que se documentó el Italian Fan Club del Rayo. Su actividad actual está por confirmar.</p></div></div><div class="abroad apn ac" data-in="1"><p class="hd"><span class="club ac"><i class="crest ac"></i>Athletic Club</span></p><div class="ab" style="--c:var(--bone);--d:300ms"><p class="p">Francia</p><p class="n num">1,51 M</p><p class="d">espectadores de media en el Athletic–PSG de Canal+, con un 8,2% de cuota. Además, tiene peña en Toulouse.</p></div><div class="ab" style="--c:var(--bone);--d:450ms"><p class="p">Italia</p><p class="n num">150</p><p class="d">socios en la peña Leones Italianos, que cumplió 25 años en 2025.</p></div><div class="ab" style="--c:var(--bone);--d:600ms"><p class="p">Estados Unidos</p><p class="n num">2015</p><p class="d">año de fundación de la peña oficial de Nueva York. ESPN emite LaLiga en el país.</p></div></div></div>
+  <p class="foot" data-in="1">Los partidos de los dos clubes se emiten en Estados Unidos (ESPN), Canadá (TSN y RDS), México, Brasil y Sudamérica.</p>
+</section>
+
+<!-- ======================= 03 TRIBUS · del público a las tribus ======================= -->
+<section class="slide bone lt s-target" data-chapter="3" data-steps="3" data-scene="target" aria-label="De la afición a las tribus">
+  <div>
+    <p class="kick" data-in="0"><b>03</b>Tribus</p>
+    <div class="tg-tag" data-in="0">Así se suele ver una afición:</div>
+    <div class="tg-line" id="tgLine" aria-label="Todos los aficionados del Rayo y del Athletic.">Todos los aficionados del Rayo y del Athletic.</div>
+  </div>
+  <div class="tg-q">
+    <p class="display" data-in="1" data-out="2" style="--d:200ms">¿De verdad todos responden a lo mismo?</p>
+    <p class="display" data-in="2" style="--d:900ms">Cuando miramos más cerca, la afición se divide en tribus.</p>
+  </div>
+</section>
+
+<!-- ======================= 03 QUÉ ES UNA TRIBU ======================= -->
+<section class="slide blue s-def" data-chapter="3" data-steps="3" data-scene="def" aria-label="Qué es una tribu">
+  <div>
+    <p class="kick" data-in="0"><b>03</b>Tribus</p>
+    <h2 class="display" data-in="0">¿Qué es una tribu?</h2>
+    <p class="h3 def-txt" data-in="0" style="--d:200ms">Una comunidad de aficionados que comparte <b>motivaciones, intereses y valores</b>, y una misma forma de relacionarse con el club.</p>
+    <p class="h2 def-hl" data-in="1" style="--d:400ms">Perfiles distintos. Una misma motivación.</p>
+    <ul class="pillars" data-in="2">
+      <li><b>1</b>Comparten lo que les mueve.</li>
+      <li><b>2</b>Habitan los mismos canales.</li>
+      <li><b>3</b>Responden a los mismos mensajes.</li>
+    </ul>
+    <p class="def-note" data-in="2" style="--d:300ms">Una persona puede estar en varias: un rayista puede ser de barrio, de previa y digital a la vez.</p>
+  </div>
+  <div class="people" id="people" aria-hidden="true"></div>
+</section>
+
+<!-- ======================= 03 LAS DOCE TRIBUS ======================= -->
+<section class="slide sand lt s-t12" data-chapter="3" data-steps="3" data-scene="t12" aria-label="Las doce tribus">
+  <div class="head">
+    <p class="kick" data-in="0"><b>03</b>Tribus</p>
+    <h2 class="display rise" data-in="0"><span class="ln"><span>Hemos identificado doce tribus</span></span><span class="ln"><span>en la afición de los dos clubes.</span></span></h2>
+    <p class="claim" data-in="0" style="--d:500ms;max-width:60ch">Son las mismas doce en el Rayo y en el Athletic. Debajo de cada una, lo que la mueve.</p>
+  </div>
+  <div class="t12" id="t12"></div>
+</section>
+
+<!-- ======================= 03 ORDEN DE PRIORIDAD ======================= -->
+<section class="slide L s-slope" data-chapter="3" data-steps="4" data-scene="slope" aria-label="Orden de prioridad de las tribus en cada club">
+  <div class="head">
+    <p class="kick" data-in="0"><b>03</b>Tribus</p>
+    <h2 class="display rise" data-in="0"><span class="ln"><span>Las mismas tribus.</span></span><span class="ln t-lime"><span>Distinto orden de prioridad.</span></span></h2>
+  </div>
+  <div class="mid">
+    <svg class="slope" id="slope" viewBox="0 0 900 650" preserveAspectRatio="xMidYMid meet" role="img" aria-label="Puesto de prioridad de cada tribu en el Rayo, a la izquierda, y en el Athletic, a la derecha."></svg>
+    <div class="sl-side">
+      <div data-in="0" data-out="1"><p class="h2">Del 1 al 12: qué tribu conviene activar antes en cada club.</p><p class="claim">Cada línea une el puesto de una tribu en el Rayo con su puesto en el Athletic.</p></div>
+      <div data-in="1" data-out="2"><p class="h2">En el Rayo, primero <b>Barrio, Previa y Digital</b>.</p><p class="claim">La identidad de Vallecas y el ritual antes del partido.</p></div>
+      <div data-in="2" data-out="3"><p class="h2">En el Athletic, primero <b>Cantera, Peñas y Digital</b>.</p><p class="claim">Barrio y Previa, que lideran en el Rayo, bajan al décimo y noveno puesto.</p></div>
+      <div data-in="3"><p class="h2">Digital es <b>tercera en los dos</b>.</p><p class="claim">Es la única tribu prioritaria que comparten.</p></div>
+    </div>
+  </div>
+  <p class="foot" data-in="0">Puesto de prioridad comercial dentro de cada club, según el modelo GECA.</p>
+</section>
+
+<!-- ======================= 03 DE CERCA · RAYO ======================= -->
+<section class="slide tribe s-close-up" data-chapter="3" data-steps="3" data-scene="closeup" data-club="rv" aria-label="Las tres tribus prioritarias del Rayo, de cerca">
+  <div>
+    <p class="cu-club swap"></p>
+    <div class="cu-av swap"></div>
+    <h2 class="cu-name swap"></h2>
+    <p class="cu-mot swap"></p>
+    <div class="cu-tabs" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+  <div class="cu-grid">
+    <div class="cub" style="--d:0ms"><p class="lb">Quiénes son</p><p class="f-prof"></p></div>
+    <div class="cub hl" style="--d:100ms"><p class="lb">Un dato</p><p class="f-ev"></p></div>
+    <div class="cub" style="--d:200ms"><p class="lb">Dónde están</p><div class="chips f-ch"></div></div>
+    <div class="cub" style="--d:300ms"><p class="lb">Inversión que recibe</p><p class="big num f-eu"></p><p>de cada 100.000 € del plan</p></div>
+  </div>
+</section>
+
+<!-- ======================= 03 DE CERCA · ATHLETIC ======================= -->
+<section class="slide tribe s-close-up" data-chapter="3" data-steps="3" data-scene="closeup" data-club="ac" aria-label="Las tres tribus prioritarias del Athletic, de cerca">
+  <div>
+    <p class="cu-club swap"></p>
+    <div class="cu-av swap"></div>
+    <h2 class="cu-name swap"></h2>
+    <p class="cu-mot swap"></p>
+    <div class="cu-tabs" aria-hidden="true"><i></i><i></i><i></i></div>
+  </div>
+  <div class="cu-grid">
+    <div class="cub" style="--d:0ms"><p class="lb">Quiénes son</p><p class="f-prof"></p></div>
+    <div class="cub hl" style="--d:100ms"><p class="lb">Un dato</p><p class="f-ev"></p></div>
+    <div class="cub" style="--d:200ms"><p class="lb">Dónde están</p><div class="chips f-ch"></div></div>
+    <div class="cub" style="--d:300ms"><p class="lb">Inversión que recibe</p><p class="big num f-eu"></p><p>de cada 100.000 € del plan</p></div>
+  </div>
+</section>
+
+<!-- ======================= 03 POTENCIAL POR ACTIVAR ======================= -->
+<section class="slide lime lt L s-pot" data-chapter="3" data-steps="4" data-scene="pot" aria-label="Comunidad pendiente por activar">
+  <div class="head">
+    <p class="kick" data-in="0"><b>03</b>Tribus</p>
+    <div class="stack">
+      <div data-in="0" data-out="3"><h2 class="display">¿Qué IP tiene más comunidad por activar?</h2><p class="claim" style="max-width:62ch">De cada 100.000 € del plan, una parte va a comunidades que ya se pueden impactar y otra a comunidades que todavía hay que desarrollar.</p></div>
+      <div data-in="3"><h2 class="display">El Rayo tiene más comunidad pendiente por activar.</h2><p class="claim" style="max-width:62ch">23.180 € de cada 100.000 €, frente a 16.750 € en el Athletic. Sobre todo en Inclusión, Viajeros y Fútbol femenino.</p></div>
+    </div>
+  </div>
+  <div class="mid" id="pot"></div>
+  <div class="pot-key" data-in="0"><span><i style="background:var(--ink)"></i>Se puede activar ya</span><span><i style="background:repeating-linear-gradient(135deg,var(--ink) 0 2px,transparent 2px 6px);box-shadow:inset 0 0 0 1.5px var(--ink)"></i>Pendiente de desarrollar</span><span>Cada cuadro, 1.000 €</span></div>
+</section>
+
+<!-- ======================= 04 ACCIONES ======================= -->
+<section class="slide bone lt S s-fmt" data-chapter="4" data-steps="3" data-scene="formats" aria-label="Acciones comerciales que mejor conectan">
+  <div class="S-l">
+    <p class="kick" data-in="0"><b>04</b>Cómo hablarles</p>
+    <div class="stack">
+      <div data-in="0" data-out="1"><h2 class="display">¿Qué acción comercial conecta mejor con cada afición?</h2><p class="claim">Ocho tipos de acción, puntuados de 0 a 10 según su encaje con las tribus, su capacidad de descubrimiento y su viabilidad.</p></div>
+      <div data-in="1" data-out="2"><h2 class="display">En el Rayo, <span class="t-rv">el relato de barrio y el comercio local.</span></h2><p class="claim">Sus tres mejores acciones hablan a Legado, Barrio y Previa.</p></div>
+      <div data-in="2"><h2 class="display">En el Athletic, la previa, las peñas y la cantera.</h2><p class="claim">Las peñas son la acción con más diferencia entre los dos clubes: 9,1 frente a 6,7.</p></div>
+    </div>
+    <p class="foot" data-in="0" style="margin-top:2rem">Junto a cada acción, las tribus a las que habla. Al avanzar, se destacan las tres mejores de cada club.</p>
+  </div>
+  <div class="S-r"><div class="fb" id="fmt"></div></div>
+</section>
+
+<!-- ======================= 04 CANALES ======================= -->
+<section class="slide L s-bins" data-chapter="4" data-steps="3" data-scene="bins" aria-label="El canal principal de cada tribu">
+  <div class="head" style="display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap">
+    <div>
+      <p class="kick" data-in="0"><b>04</b>Cómo hablarles</p>
+      <div class="stack">
+        <div data-in="0" data-out="1"><h2 class="display">¿Dónde vive cada tribu?</h2><p class="claim">Cada tribu tiene un canal principal: el sitio donde es más fácil encontrarla.</p></div>
+        <div data-in="1" data-out="2"><h2 class="display">En el Rayo manda <span class="t-lime">el comercio y la hostelería.</span></h2><p class="claim">Es el canal principal de tres tribus: Legado, Barrio y Previa.</p></div>
+        <div data-in="2"><h2 class="display">En el Athletic manda <span class="t-lime">el estadio.</span></h2><p class="claim">Es el canal principal de Barrio, Estadio y Previa.</p></div>
+      </div>
+    </div>
+    <div class="ctab" data-in="0" aria-hidden="true"><span class="club rv"><i class="crest rv"></i>Rayo</span><span class="bar"></span><span class="club ac"><i class="crest ac"></i>Athletic</span></div>
+  </div>
+  <div class="mid" style="align-content:stretch"><div class="bins" id="bins"></div></div>
+  <p class="foot" data-in="0">En España, el 87% de los aficionados ve fútbol en casa cada mes y el 57%, en bares (LALIGA y Toluna, 2026).</p>
+</section>
+
+<!-- ======================= 05 INVERSIÓN · 100.000 € ======================= -->
+<section class="slide blue s-tree" data-chapter="5" data-steps="3" data-scene="tree" aria-label="Cómo repartiríamos 100.000 euros">
+  <div class="tree-l">
+    <p class="kick" data-in="0"><b>05</b>Inversión</p>
+    <h2 class="display" data-in="0">Si tuviésemos que invertir 100.000 € en promoción…</h2>
+    <p class="claim" data-in="0" style="--d:300ms;color:var(--bone)">Ya sabemos quiénes son las tribus, en qué canales habitan y cómo impactarlas. Esta sería la distribución.</p>
+    <div class="stack tree-who">
+      <p data-in="1" data-out="2"><i class="crest rv"></i><span><b>Rayo.</b> Primero, Instagram: 19.240 €.</span></p>
+      <p data-in="2"><i class="crest ac"></i><span><b>Athletic.</b> Primero, YouTube y OTT: 18.380 €.</span></p>
+    </div>
+    <div class="tree-leg" data-in="1">
+      <div><i style="background:var(--g-dig)"></i>Grandes plataformas digitales</div>
+      <div><i style="background:var(--g-tv)"></i>Televisión</div>
+      <div><i style="background:var(--g-com)"></i>Comunidad y presencial</div>
+      <div><i style="background:var(--g-own)"></i>Canales propios del club</div>
+    </div>
+  </div>
+  <div class="tree" id="tree" aria-label="Reparto de 100.000 euros por canal"></div>
+</section>
+
+<!-- ======================= 05 POR TRIBU ======================= -->
+<section class="slide bone lt L s-ptr" data-chapter="5" data-steps="2" data-scene="ptr" aria-label="Para qué tribu trabaja cada euro">
+  <div class="head" style="display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap">
+    <div>
+      <p class="kick" data-in="0"><b>05</b>Inversión</p>
+      <h2 class="display" data-in="0">¿Para qué tribu trabaja cada euro?</h2>
+      <p class="claim" data-in="0" style="--d:200ms;max-width:60ch">Los tres canales con más inversión de cada club, desglosados según la tribu a la que se dirige el dinero.</p>
+    </div>
+    <div class="ctab s1" data-in="0" aria-hidden="true"><span class="club rv"><i class="crest rv"></i>Rayo</span><span class="bar"></span><span class="club ac"><i class="crest ac"></i>Athletic</span></div>
+  </div>
+  <div class="mid panes" id="ptr"></div>
+  <p class="foot" data-in="0">Cada barra es el total de ese canal. Cada tramo, la parte que va a una tribu.</p>
+</section>
+
+<!-- ======================= 05 GRANDES O COMUNIDAD ======================= -->
+<section class="slide sand lt L s-grp" data-chapter="5" data-steps="2" data-scene="grp" aria-label="Grandes plataformas o comunidad">
+  <div class="head">
+    <p class="kick" data-in="0"><b>05</b>Inversión</p>
+    <h2 class="display" data-in="0">¿Grandes plataformas o comunidad? <span class="t-rv">Mitad y mitad.</span></h2>
+    
+  </div>
+  <div class="mid"><div class="grp" id="grp"></div></div>
+  <div class="gr-def" data-in="1">
+    <div style="--c:var(--g-dig)"><b>Grandes plataformas digitales</b><span>Instagram, YouTube y OTT, TikTok, Facebook, X y pódcast</span></div>
+    <div style="--c:var(--g-tv)"><b>Televisión</b><span>Retransmisión autorizada</span></div>
+    <div style="--c:var(--g-com)"><b>Comunidad y presencial</b><span>Comercios y hostelería, estadio y eventos, cantera y fundación, peñas</span></div>
+    <div style="--c:var(--g-own)"><b>Canales propios</b><span>Web oficial y comunicación directa</span></div>
+  </div>
+</section>
+
+<!-- ======================= 06 VOCES ======================= -->
+<section class="slide L s-voices" data-chapter="6" data-steps="3" data-scene="voices" aria-label="Las voces que mejor conectan con cada afición">
+  <div class="head" style="display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap">
+    <div>
+      <p class="kick" data-in="0"><b>06</b>Voces y marcas</p>
+      <h2 class="display" data-in="0">¿Quién debería contarlo?</h2>
+      <p class="claim" data-in="0" style="--d:200ms;max-width:64ch">Ya sabemos en qué canales estar. Estos son los creadores y las voces que mejor conectarían con las tribus de cada club para promocionar.</p>
+    </div>
+    <div class="ctab" data-in="0" aria-hidden="true"><span class="club rv"><i class="crest rv"></i>Rayo</span><span class="bar"></span><span class="club ac"><i class="crest ac"></i>Athletic</span></div>
+  </div>
+  <div class="mid panes" id="voices"></div>
+  <p class="foot" data-in="0">Candidatos a validar y contactar por sus vías públicas, en el orden propuesto. Ninguno está contratado.</p>
+</section>
+
+<!-- ======================= 06 MARCAS AFINES ======================= -->
+<section class="slide bone lt L s-bfit" data-chapter="6" data-steps="3" data-scene="bfit" aria-label="Marcas que casan con las tribus">
+  <div class="head" style="display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap">
+    <div>
+      <p class="kick" data-in="0"><b>06</b>Voces y marcas</p>
+      <h2 class="display" data-in="0">¿Qué marcas casan mejor con las tribus de cada IP?</h2>
+      <p class="claim" data-in="0" style="--d:200ms;max-width:70ch">Para cada tribu: la categoría de marca que mejor encaja, dónde se vería y qué marca del sector ya está en el club.</p>
+    </div>
+    <div class="ctab" data-in="0" aria-hidden="true"><span class="club rv"><i class="crest rv"></i>Rayo</span><span class="bar"></span><span class="club ac"><i class="crest ac"></i>Athletic</span></div>
+  </div>
+  <div class="mid panes" id="bfit"></div>
+  <p class="foot" data-in="0">La UTV es la publicidad virtual en la señal de televisión. Lo que va «aparte» necesita un acuerdo distinto del de la UTV.</p>
+</section>
+
+<!-- ======================= 06 MARCAS PRESENTES ======================= -->
+<section class="slide L s-zones" data-chapter="6" data-steps="3" data-scene="zones" aria-label="Marcas presentes en cada club y dónde aparecen">
+  <div class="head" style="display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap">
+    <div>
+      <p class="kick" data-in="0"><b>06</b>Voces y marcas</p>
+      <div class="stack">
+        <div data-in="0" data-out="1"><h2 class="display">¿Qué marcas ocupan hoy cada club?</h2><p class="claim" style="max-width:60ch">Y dónde aparece cada una. La UTV es el espacio que queda por ocupar: sus derechos están en renovación.</p></div>
+        <div data-in="1" data-out="2"><h2 class="display">El Rayo trabaja con <span class="t-rv">4 marcas.</span></h2><p class="claim">DIGI, Umbro, Bravo y Mahou.</p></div>
+        <div data-in="2"><h2 class="display">El Athletic, con <span class="t-lime">14.</span></h2><p class="claim">La mayoría, en las equipaciones y en el estadio.</p></div>
+      </div>
+    </div>
+    <div class="ctab" data-in="0" aria-hidden="true"><span class="club rv"><i class="crest rv"></i>Rayo</span><span class="bar"></span><span class="club ac"><i class="crest ac"></i>Athletic</span></div>
+  </div>
+  <div class="mid panes" id="zones" style="align-content:stretch"></div>
+  <p class="foot" data-in="0">Contorno discontinuo: presencia histórica o sin confirmar. LED perimetral, photocall y banners web: ningún club publica qué marca los ocupa.</p>
+</section>
+
+<!-- ======================= 07 REDES ======================= -->
+<section class="slide bone lt L s-net" data-chapter="7" data-steps="4" data-scene="social" aria-label="La comunidad de cada club en redes">
+  <div class="head" style="display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap">
+    <div>
+      <p class="kick" data-in="0"><b>07</b>Redes y audiencias</p>
+      <div class="stack">
+        <h2 class="display" data-in="0" data-out="3">Así funciona la comunidad de cada club en redes.</h2>
+        <h2 class="display" data-in="3">El Athletic tiene más comunidad. <span class="t-rv">El Rayo, más conversación.</span></h2>
+      </div>
+    </div>
+    <div class="net-tabs" data-in="0" id="netTabs"><span>Instagram</span><span>TikTok</span><span>YouTube y vídeo</span><span>Conversación</span></div>
+  </div>
+  <div class="mid"><div class="net" id="net"><div class="net-name"></div><div class="duels"></div></div></div>
+  <p class="foot" data-in="0">Seguir a una cuenta no equivale a una persona única.</p>
+</section>
+
+<!-- ======================= 07 TELEVISIÓN ======================= -->
+<section class="slide sand lt L s-tv" data-chapter="7" data-steps="4" data-scene="tv" aria-label="Audiencias en televisión">
+  <div class="head" style="display:flex;justify-content:space-between;align-items:flex-end;gap:2rem;flex-wrap:wrap">
+    <div>
+      <p class="kick" data-in="0"><b>07</b>Redes y audiencias</p>
+      <div class="stack">
+        <div data-in="0" data-out="3"><h2 class="display">Audiencias en televisión: casi empatados.</h2></div>
+        <div data-in="3"><h2 class="display">Por partido, el Athletic va algo por delante.</h2><p class="claim" style="max-width:64ch">En el conjunto de la temporada, el Rayo llega a más personas distintas.</p></div>
+      </div>
+    </div>
+    <div class="net-tabs" data-in="0" id="tvTabs"><span>Audiencia media</span><span>Espectadores únicos</span><span>Personas distintas</span><span>Partido más visto</span></div>
+  </div>
+  <div class="mid"><div class="net" id="tvnet"><div class="net-name"></div><div class="duels"></div></div></div>
+  <p class="foot" data-in="0">La audiencia de un partido no es la exposición de la UTV: redes, OTT, comercios y peñas se contratan aparte.</p>
+</section>
+
+<!-- ======================= 08 PROPUESTA RAYO ======================= -->
+<section class="slide lime lt s-prop" data-chapter="8" data-steps="3" aria-label="Propuesta para el Rayo Vallecano">
+  <div>
+    <p class="kick" data-in="0"><b>08</b>Propuesta para el Rayo Vallecano</p>
+    <div class="pp-head" data-in="0" style="--d:150ms"><i class="crest rv"></i><div><p class="pp-offer">UTV nacional + <em>relato de Vallecas</em> + promoción de proximidad + vídeo social.</p><p class="claim" style="color:var(--ink-2)">Su punto fuerte: atención y crecimiento.</p></div></div>
+  </div>
+  <div class="pgrid">
+    <div class="pc" data-in="1"><p class="lb">Mercados <span>02</span></p><p class="tx">Reino Unido, Alemania e Italia, con derechos por territorio.</p></div>
+    <div class="pc" data-in="1" style="--d:120ms"><p class="lb">Tribus <span>03</span></p><p class="tx">Barrio, Previa y Digital.</p></div>
+    <div class="pc" data-in="1" style="--d:240ms"><p class="lb">Qué contar <span>04</span></p><p class="tx">Relatos de identidad y legado. Promoción con comercios locales.</p></div>
+    <div class="pc" data-in="2"><p class="lb">Dónde invertir <span>05</span></p><p class="tx">Instagram, comercios y hostelería, YouTube y OTT: 45.380 € de cada 100.000 €.</p></div>
+    <div class="pc" data-in="2" style="--d:120ms"><p class="lb">Con quién <span>06</span></p><p class="tx">Álvaro Casares, Pasión por el Rayo / En Clave de Franja y Unión Rayo.</p></div>
+    <div class="pc dk" data-in="2" style="--d:240ms"><p class="lb">Marcas a buscar <span>06</span></p><p class="tx">Retail de proximidad, hostelería, tecnología y entretenimiento.</p></div>
+  </div>
+</section>
+
+<!-- ======================= 08 PROPUESTA ATHLETIC ======================= -->
+<section class="slide lime lt s-prop" data-chapter="8" data-steps="3" aria-label="Propuesta para el Athletic Club">
+  <div>
+    <p class="kick" data-in="0"><b>08</b>Propuesta para el Athletic Club</p>
+    <div class="pp-head" data-in="0" style="--d:150ms"><i class="crest ac"></i><div><p class="pp-offer">UTV nacional + <em>previa y postpartido</em> + cantera y red de peñas.</p><p class="claim" style="color:var(--ink-2)">Su punto fuerte: proyección comercial, comunidad y viajabilidad.</p></div></div>
+  </div>
+  <div class="pgrid">
+    <div class="pc" data-in="1"><p class="lb">Mercados <span>02</span></p><p class="tx">Francia, Italia y Estados Unidos, con derechos por territorio.</p></div>
+    <div class="pc" data-in="1" style="--d:120ms"><p class="lb">Tribus <span>03</span></p><p class="tx">Cantera, Peñas y Digital.</p></div>
+    <div class="pc" data-in="1" style="--d:240ms"><p class="lb">Qué contar <span>04</span></p><p class="tx">Previa, entrevistas y postpartido. Peñas y encuentros. Fútbol base.</p></div>
+    <div class="pc" data-in="2"><p class="lb">Dónde invertir <span>05</span></p><p class="tx">YouTube y OTT, estadio y eventos, peñas: 50.180 € de cada 100.000 €.</p></div>
+    <div class="pc" data-in="2" style="--d:120ms"><p class="lb">Con quién <span>06</span></p><p class="tx">Hadi Anani / Proyecto Hadi, Senén Morán y Kevin Doyle / Cortando el Bacalao.</p></div>
+    <div class="pc dk" data-in="2" style="--d:240ms"><p class="lb">Marcas a buscar <span>06</span></p><p class="tx">Salud y educación deportiva, viajes y fidelización, tecnología y contenidos.</p></div>
+  </div>
+</section>
+
+<!-- ======================= 08 PARA LOS DOS ======================= -->
+<section class="slide bone lt L s-common" data-chapter="8" data-steps="2" aria-label="Condiciones para las dos propuestas">
+  <div class="head">
+    <p class="kick" data-in="0"><b>08</b>Propuesta</p>
+    <h2 class="display rise" data-in="0"><span class="ln"><span>Y tres condiciones</span></span><span class="ln"><span>para las dos.</span></span></h2>
+  </div>
+  <div class="mid"><div class="common">
+    <div class="cm" data-in="1"><p class="n">01</p><p class="h3">Pilotos fuera de España, con derechos por territorio.</p><p>Tres mercados por club, siempre que la UTV permita insertar publicidad país a país.</p></div>
+    <div class="cm" data-in="1" style="--d:150ms"><p class="n">02</p><p class="h3">Cada activo, su contrato.</p><p>Redes, Athletic Play, RVM TV, comercios y peñas no entran solos en la UTV: se contratan aparte.</p></div>
+    <div class="cm" data-in="1" style="--d:300ms"><p class="n">03</p><p class="h3">Respetar a los patrocinadores actuales.</p><p>Antes de ofrecer un competidor, respetar las categorías de DIGI, Umbro, Castore, Kutxabank, IMQ, Cabify y Vueling.</p></div>
+  </div></div>
+  <span></span>
+</section>
+
+<!-- ======================= 09 CONCLUSIÓN · VEREDICTO ======================= -->
+<section class="slide blue s-verdict" data-chapter="9" data-steps="3" data-scene="verdict" aria-label="Conclusión: qué IP es más fuerte">
+  <div class="vd-l">
+    <p class="kick" data-in="0"><b>09</b>Conclusión</p>
+    <h2 class="hero rise" data-in="0"><span class="ln"><span style="--i:0">El Athletic es hoy</span></span><span class="ln t-lime"><span style="--i:1">la IP más fuerte.</span></span></h2>
+    <div class="vd-score" data-in="0" style="--d:700ms">
+      <div><i class="crest ac"></i><b class="num">69,7</b><span>Athletic Club</span></div>
+      <div class="vs">frente a</div>
+      <div><i class="crest rv"></i><b class="num">65,5</b><span>Rayo Vallecano</span></div>
+    </div>
+    <p class="vd-but" data-in="2">Pero el Rayo es la IP que más empuja: más impulso, más conversación y un inventario mucho menos ocupado.</p>
+  </div>
+  <ol class="vd-why" data-in="1">
+    <li style="--d:0ms"><b>1</b><div><p class="t">Más proyección comercial.</p><p class="d">25,1 de 32 puntos, frente a 22,3. Es de donde sale la mayor parte de su ventaja.</p></div></li>
+    <li style="--d:180ms"><b>2</b><div><p class="t">Más comunidad y más capacidad de viajar.</p><p class="d">Huella de comunidad: 90 frente a 60. Viajabilidad: 79 frente a 66.</p></div></li>
+    <li style="--d:360ms"><b>3</b><div><p class="t">Más fácil de activar.</p><p class="d">El 83% de su plan llega a comunidades que ya se pueden impactar. En el Rayo, el 77%.</p></div></li>
+  </ol>
+</section>
+
+<!-- ======================= 09 CONCLUSIÓN · FORTALEZAS Y DIFICULTADES ======================= -->
+<section class="slide bone lt L s-fd" data-chapter="9" data-steps="2" aria-label="Fortalezas y dificultades de cada IP">
+  <div class="head">
+    <p class="kick" data-in="0"><b>09</b>Conclusión</p>
+    <div class="stack">
+      <h2 class="display" data-in="0" data-out="1">El Rayo: <span class="t-rv">mucho impulso, poca escala.</span></h2>
+      <h2 class="display" data-in="1">El Athletic: mucha escala, poca conversación.</h2>
+    </div>
+  </div>
+  <div class="mid panes">
+    <div class="fd rv" data-in="0" data-out="1"><p class="fd-club"><span class="club rv"><i class="crest rv"></i>Rayo Vallecano</span></p>
+      <div class="fd-col pos"><p class="fd-h">Fortalezas</p><ul><li style="--d:150ms"><b>Impulso e intensidad</b><span>80 de 100 en los dos indicadores, frente a 50 y 60 del Athletic.</span></li><li style="--d:260ms"><b>Primero de LaLiga en conversación</b><span>179 interacciones por cada mil seguidores.</span></li><li style="--d:370ms"><b>Llega a más personas en televisión</b><span>4.642.000 personas distintas en la primera vuelta de 2025/26.</span></li><li style="--d:480ms"><b>Inventario con margen</b><span>4 marcas en el club, frente a 14 en el Athletic.</span></li></ul></div>
+      <div class="fd-col neg"><p class="fd-h">Dificultades</p><ul><li style="--d:150ms"><b>Comunidad digital pequeña</b><span>409.818 seguidores en Instagram y 30.500 suscriptores en YouTube.</span></li><li style="--d:260ms"><b>Viaja menos</b><span>66 de 100 en viajabilidad. Su mejor mercado exterior llega a 57.</span></li><li style="--d:370ms"><b>Más comunidad por desarrollar</b><span>23.180 € de cada 100.000 € van a comunidades aún por activar.</span></li><li style="--d:480ms"><b>TikTok casi parado</b><span>1 publicación en el periodo, con 969.800 seguidores.</span></li></ul></div></div>
+    <div class="fd ac" data-in="1"><p class="fd-club"><span class="club ac"><i class="crest ac"></i>Athletic Club</span></p>
+      <div class="fd-col pos"><p class="fd-h">Fortalezas</p><ul><li style="--d:150ms"><b>Proyección comercial y marca</b><span>25,1 de 32 puntos en proyección comercial y 85 de 100 en valor de marca.</span></li><li style="--d:260ms"><b>Comunidad grande y organizada</b><span>1,7 M en Instagram, 10,6 M en TikTok y 458 peñas.</span></li><li style="--d:370ms"><b>Viaja mejor</b><span>79 de 100 en viajabilidad. Francia, al nivel de España.</span></li><li style="--d:480ms"><b>Su primera tribu se activa ya</b><span>Toda la inversión en Cantera llega a comunidad que ya se puede impactar.</span></li></ul></div>
+      <div class="fd-col neg"><p class="fd-h">Dificultades</p><ul><li style="--d:150ms"><b>Poca conversación</b><span>11 interacciones por cada mil seguidores: puesto 15 de LaLiga.</span></li><li style="--d:260ms"><b>Menos impulso</b><span>50 de 100, frente a 80 del Rayo.</span></li><li style="--d:370ms"><b>Inventario más ocupado</b><span>14 marcas, con categorías que hay que respetar antes de vender.</span></li><li style="--d:480ms"><b>Audiencia similar a la del Rayo</b><span>370.667 espectadores de media por partido, frente a 359.571, pese a su mayor comunidad.</span></li></ul></div></div>
+  </div>
+  <span></span>
+</section>
+
+<!-- ======================= CIERRE ======================= -->
+<section class="slide s-close" data-chapter="9" data-scene="close" aria-label="Cierre">
+  <canvas class="full-canvas" aria-hidden="true"></canvas>
+  <div class="veil"></div>
+  <h2 class="close-t rise" data-in="0"><span class="ln"><span style="--i:0">Dos IPs.</span></span><span class="ln t-lime"><span style="--i:1">Dos propuestas.</span></span></h2>
+  <div class="close-sub" data-in="0" style="--d:900ms"><i class="geca"></i><span>Atlas IP · noviembre de 2026</span><i class="crest rv"></i><i class="crest ac"></i></div>
+  <p class="foot" data-in="0" style="--d:1300ms;margin-top:2rem">Fuentes: clubes, LaLiga, LALIGA y Toluna, GWI, Barlovento, Fanpage Karma, Google Trends y Bakery Group. Modelo GECA exploratorio.</p>
+</section>
+
+</main>
+
+<script src="app.js"></script>
+</body>
+</html>
